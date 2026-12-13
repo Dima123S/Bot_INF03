@@ -1,0 +1,3098 @@
+[
+  {
+    "topic": "HTML",
+    "q": "Znacznik hiperłącza w HTML to:",
+    "opts": [
+      "<href>",
+      "<a>",
+      "<url>",
+      "<link>"
+    ],
+    "a": 1,
+    "why": "Odnośnik to znacznik <a href=\"...\">."
+  },
+  {
+    "topic": "HTML",
+    "q": "Atrybut href służy do:",
+    "opts": [
+      "języka skryptu",
+      "tytułu strony",
+      "nazwy pliku CSS",
+      "adresu docelowego odnośnika"
+    ],
+    "a": 3,
+    "why": "href = Hypertext Reference — adres linku."
+  },
+  {
+    "topic": "HTML",
+    "q": "Aby otworzyć link w nowej karcie, ustaw:",
+    "opts": [
+      "target=\"_blank\"",
+      "rel=\"new\"",
+      "target=\"new\"",
+      "target=\"_self\""
+    ],
+    "a": 0,
+    "why": "target=\"_blank\" otwiera w nowej karcie/oknie."
+  },
+  {
+    "topic": "HTML",
+    "q": "Znacznik obrazka to:",
+    "opts": [
+      "<img>",
+      "<pic>",
+      "<image>",
+      "<src>"
+    ],
+    "a": 0,
+    "why": "Obraz wstawiasz znacznikiem <img>."
+  },
+  {
+    "topic": "HTML",
+    "q": "Obowiązkowy atrybut <img> dla dostępności to:",
+    "opts": [
+      "alt",
+      "name",
+      "id",
+      "title"
+    ],
+    "a": 0,
+    "why": "alt opisuje obraz, gdy nie widać grafiki."
+  },
+  {
+    "topic": "HTML",
+    "q": "Znacznik formularza to:",
+    "opts": [
+      "<input>",
+      "<label>",
+      "<fieldset>",
+      "<form>"
+    ],
+    "a": 3,
+    "why": "Cały formularz owija się w <form>."
+  },
+  {
+    "topic": "HTML",
+    "q": "Pole tekstowe jednoliniowe to:",
+    "opts": [
+      "<input type=\"area\">",
+      "<textarea>",
+      "<input type=\"text\">",
+      "<text>"
+    ],
+    "a": 2,
+    "why": "Jedna linia = input type=\"text\"."
+  },
+  {
+    "topic": "HTML",
+    "q": "Wieloliniowe pole tekstu to:",
+    "opts": [
+      "<textarea>",
+      "<p contenteditable>",
+      "<input type=\"text\">",
+      "<input type=\"multiline\">"
+    ],
+    "a": 0,
+    "why": "Wiele linii = <textarea>."
+  },
+  {
+    "topic": "HTML",
+    "q": "Lista rozwijana to:",
+    "opts": [
+      "<list>",
+      "<dropdown>",
+      "<select> + <option>",
+      "<ul type=\"select\">"
+    ],
+    "a": 2,
+    "why": "Select z optionami."
+  },
+  {
+    "topic": "HTML",
+    "q": "Checkbox tworzy się jako:",
+    "opts": [
+      "<check>",
+      "<box>",
+      "<input type=\"check\">",
+      "<input type=\"checkbox\">"
+    ],
+    "a": 3,
+    "why": "type=\"checkbox\"."
+  },
+  {
+    "topic": "HTML",
+    "q": "Radio button to:",
+    "opts": [
+      "<radio>",
+      "<input type=\"option\">",
+      "<input type=\"check\">",
+      "<input type=\"radio\">"
+    ],
+    "a": 3,
+    "why": "type=\"radio\" — wybór jednego z grupy name."
+  },
+  {
+    "topic": "HTML",
+    "q": "Przycisk wysyłający formularz:",
+    "opts": [
+      "<form submit>",
+      "<input type=\"send\">",
+      "<input type=\"submit\"> lub <button type=\"submit\">",
+      "<button type=\"button\">"
+    ],
+    "a": 2,
+    "why": "type=\"submit\" wysyła formularz."
+  },
+  {
+    "topic": "HTML",
+    "q": "Nagłówek najwyższego poziomu to:",
+    "opts": [
+      "<title>",
+      "<h1>",
+      "<h6>",
+      "<header>"
+    ],
+    "a": 1,
+    "why": "h1 to najważniejszy nagłówek treści."
+  },
+  {
+    "topic": "HTML",
+    "q": "Znacznik <title> umieszczasz w:",
+    "opts": [
+      "<footer>",
+      "<nav>",
+      "<head>",
+      "<body>"
+    ],
+    "a": 2,
+    "why": "Tytuł karty przeglądarki jest w <head>."
+  },
+  {
+    "topic": "HTML",
+    "q": "Lista numerowana to:",
+    "opts": [
+      "<ul>",
+      "<ol>",
+      "<list>",
+      "<dl>"
+    ],
+    "a": 1,
+    "why": "ol = ordered list."
+  },
+  {
+    "topic": "HTML",
+    "q": "Lista punktowana to:",
+    "opts": [
+      "<menu>",
+      "<ol>",
+      "<li>",
+      "<ul>"
+    ],
+    "a": 3,
+    "why": "ul = unordered list."
+  },
+  {
+    "topic": "HTML",
+    "q": "Element listy to:",
+    "opts": [
+      "<li>",
+      "<point>",
+      "<list>",
+      "<item>"
+    ],
+    "a": 0,
+    "why": "li = list item."
+  },
+  {
+    "topic": "HTML",
+    "q": "Tabela w HTML zaczyna się od:",
+    "opts": [
+      "<tr>",
+      "<grid>",
+      "<table>",
+      "<td>"
+    ],
+    "a": 2,
+    "why": "Całość w <table>."
+  },
+  {
+    "topic": "HTML",
+    "q": "Wiersz tabeli to:",
+    "opts": [
+      "<row>",
+      "<th>",
+      "<tr>",
+      "<td>"
+    ],
+    "a": 2,
+    "why": "tr = table row."
+  },
+  {
+    "topic": "HTML",
+    "q": "Komórka danych tabeli to:",
+    "opts": [
+      "<tr>",
+      "<th>",
+      "<td>",
+      "<cell>"
+    ],
+    "a": 2,
+    "why": "td = table data."
+  },
+  {
+    "topic": "HTML",
+    "q": "Komórka nagłówka tabeli to:",
+    "opts": [
+      "<td>",
+      "<thead>",
+      "<caption>",
+      "<th>"
+    ],
+    "a": 3,
+    "why": "th = table header."
+  },
+  {
+    "topic": "HTML",
+    "q": "Znacznik semantyki dla nawigacji:",
+    "opts": [
+      "<nav>",
+      "<section>",
+      "<aside>",
+      "<menu>"
+    ],
+    "a": 0,
+    "why": "<nav> oznacza blok nawigacji."
+  },
+  {
+    "topic": "HTML",
+    "q": "Główna treść strony to zwykle:",
+    "opts": [
+      "<body> tylko",
+      "<div id=\"main\"> obowiązkowo",
+      "<article> zawsze",
+      "<main>"
+    ],
+    "a": 3,
+    "why": "<main> to semantyczna główna treść."
+  },
+  {
+    "topic": "HTML",
+    "q": "Stopka strony to:",
+    "opts": [
+      "<end>",
+      "<aside>",
+      "<bottom>",
+      "<footer>"
+    ],
+    "a": 3,
+    "why": "<footer> — stopka."
+  },
+  {
+    "topic": "HTML",
+    "q": "canvas służy do:",
+    "opts": [
+      "odtwarzania wideo",
+      "osadzania PDF",
+      "rysowania grafiki skryptem",
+      "formularzy"
+    ],
+    "a": 2,
+    "why": "<canvas> + JS = rysunek."
+  },
+  {
+    "topic": "HTML",
+    "q": "Wideo wstawiasz znacznikiem:",
+    "opts": [
+      "<video>",
+      "<embed video>",
+      "<media>",
+      "<movie>"
+    ],
+    "a": 0,
+    "why": "<video src=\"...\"> lub <source> wewnątrz."
+  },
+  {
+    "topic": "HTML",
+    "q": "Meta charset UTF-8 zapisujesz jako:",
+    "opts": [
+      "<head charset>",
+      "<meta encoding=\"utf\">",
+      "<charset UTF-8>",
+      "<meta charset=\"UTF-8\">"
+    ],
+    "a": 3,
+    "why": "Standardowy zapis w head."
+  },
+  {
+    "topic": "HTML",
+    "q": "Połączenie zewnętrznego CSS:",
+    "opts": [
+      "<link rel=\"stylesheet\" href=\"a.css\">",
+      "<script src=\"a.css\">",
+      "<style src=\"a.css\">",
+      "<css href=\"a.css\">"
+    ],
+    "a": 0,
+    "why": "link rel=\"stylesheet\"."
+  },
+  {
+    "topic": "HTML",
+    "q": "Dołączenie skryptu JS:",
+    "opts": [
+      "<link src=\"a.js\">",
+      "<script src=\"a.js\"></script>",
+      "<script href=\"a.js\">",
+      "<js src=\"a.js\">"
+    ],
+    "a": 1,
+    "why": "script z atrybutem src."
+  },
+  {
+    "topic": "HTML",
+    "q": "Placeholder w input to:",
+    "opts": [
+      "domyślna wartość wysyłana",
+      "podpowiedź w polu, znika przy pisaniu",
+      "etykieta label",
+      "typ pola"
+    ],
+    "a": 1,
+    "why": "placeholder to tylko podpowiedź UI."
+  },
+  {
+    "topic": "HTML",
+    "q": "Atrybut required oznacza:",
+    "opts": [
+      "pole ukryte",
+      "pole tylko do odczytu",
+      "pole liczbowe",
+      "pole obowiązkowe przed submit"
+    ],
+    "a": 3,
+    "why": "Przeglądarka nie wyśle pustego required."
+  },
+  {
+    "topic": "HTML",
+    "q": "type=\"number\" w input to:",
+    "opts": [
+      "tylko tekst",
+      "hasło",
+      "checkbox",
+      "pole liczbowe"
+    ],
+    "a": 3,
+    "why": "Przeglądarka oczekuje liczby."
+  },
+  {
+    "topic": "HTML",
+    "q": "type=\"password\" pokazuje:",
+    "opts": [
+      "zwykły tekst",
+      "maskowane znaki",
+      "datę",
+      "plik"
+    ],
+    "a": 1,
+    "why": "Hasło jest maskowane."
+  },
+  {
+    "topic": "HTML",
+    "q": "type=\"file\" służy do:",
+    "opts": [
+      "koloru",
+      "emaila",
+      "uploadu pliku",
+      "zakresu"
+    ],
+    "a": 2,
+    "why": "Wybór pliku z dysku."
+  },
+  {
+    "topic": "HTML",
+    "q": "label powiązujesz z input przez:",
+    "opts": [
+      "for=\"id\" i id pola",
+      "class",
+      "name",
+      "value"
+    ],
+    "a": 0,
+    "why": "for musi równać się id inputa."
+  },
+  {
+    "topic": "HTML",
+    "q": "Metodę formularza GET używasz, gdy:",
+    "opts": [
+      "dane mogą być w URL (odczyt/wyszukiwanie)",
+      "zawsze przy loginie",
+      "nigdy",
+      "wysyłasz duże pliki"
+    ],
+    "a": 0,
+    "why": "GET wkłada dane w query string."
+  },
+  {
+    "topic": "HTML",
+    "q": "Metodę POST wybierasz, gdy:",
+    "opts": [
+      "wysyłasz dane do zapisania / wrażliwe",
+      "chcesz krótkie URL",
+      "tylko do CSS",
+      "dla linków"
+    ],
+    "a": 0,
+    "why": "POST nie wkłada haseł w adres."
+  },
+  {
+    "topic": "HTML",
+    "q": "Znacznik <br> oznacza:",
+    "opts": [
+      "nowy akapit",
+      "pogrubienie",
+      "łamanie linii",
+      "listę"
+    ],
+    "a": 2,
+    "why": "br = break line."
+  },
+  {
+    "topic": "HTML",
+    "q": "Znacznik <hr> to:",
+    "opts": [
+      "linia pozioma / separator",
+      "nagłówek",
+      "ramka obrazu",
+      "hiperłącze"
+    ],
+    "a": 0,
+    "why": "hr = horizontal rule."
+  },
+  {
+    "topic": "HTML",
+    "q": "Pogrubienie semantyczne (ważne) to:",
+    "opts": [
+      "<em>",
+      "<strong>",
+      "<bold>",
+      "<b>"
+    ],
+    "a": 1,
+    "why": "strong = znaczenie, b = tylko wygląd."
+  },
+  {
+    "topic": "HTML",
+    "q": "Kursywa semantyczna (nacisk) to:",
+    "opts": [
+      "<mark>",
+      "<em>",
+      "<i>",
+      "<italic>"
+    ],
+    "a": 1,
+    "why": "em = emphasis."
+  },
+  {
+    "topic": "HTML",
+    "q": "Komentarz HTML zapisujesz:",
+    "opts": [
+      "<!-- komentarz -->",
+      "/* komentarz */",
+      "// komentarz",
+      "# komentarz"
+    ],
+    "a": 0,
+    "why": "Tylko <!-- ... -->."
+  },
+  {
+    "topic": "HTML",
+    "q": "Dołączenie favicon zwykle przez:",
+    "opts": [
+      "<script favicon>",
+      "<link rel=\"icon\" href=\"...\">",
+      "<meta icon>",
+      "<img favicon>"
+    ],
+    "a": 1,
+    "why": "link rel=\"icon\"."
+  },
+  {
+    "topic": "HTML",
+    "q": "Atrybut id w dokumencie:",
+    "opts": [
+      "zastępuje class",
+      "może się powtarzać dowolnie",
+      "tylko na body",
+      "powinien być unikalny"
+    ],
+    "a": 3,
+    "why": "id = jeden na stronę."
+  },
+  {
+    "topic": "HTML",
+    "q": "class możesz użyć:",
+    "opts": [
+      "wiele razy na wielu elementach",
+      "tylko raz",
+      "tylko na div",
+      "tylko w CSS, nie w HTML"
+    ],
+    "a": 0,
+    "why": "class grupuje elementy."
+  },
+  {
+    "topic": "HTML",
+    "q": "Semantyczny blok artykułu to:",
+    "opts": [
+      "<span>",
+      "<div>",
+      "<p>",
+      "<article>"
+    ],
+    "a": 3,
+    "why": "article = samodzielna treść."
+  },
+  {
+    "topic": "HTML",
+    "q": "Inline element przykładowo to:",
+    "opts": [
+      "<section>",
+      "<p>",
+      "<span>",
+      "<div>"
+    ],
+    "a": 2,
+    "why": "span jest inline."
+  },
+  {
+    "topic": "HTML",
+    "q": "Blokowy element przykładowo to:",
+    "opts": [
+      "<a>",
+      "<div>",
+      "<span>",
+      "<strong>"
+    ],
+    "a": 1,
+    "why": "div jest block."
+  },
+  {
+    "topic": "HTML",
+    "q": "Aby przesłać checkboxy jako grupę, ustawiasz:",
+    "opts": [
+      "type=\"group\"",
+      "różne name",
+      "to samo name",
+      "to samo id"
+    ],
+    "a": 2,
+    "why": "Wspólne name tworzy grupę wartości."
+  },
+  {
+    "topic": "HTML",
+    "q": "Radio w jednej grupie muszą mieć:",
+    "opts": [
+      "to samo name",
+      "różne name",
+      "type=\"group\"",
+      "to samo id"
+    ],
+    "a": 0,
+    "why": "name łączy radio w wybór jednego."
+  },
+  {
+    "topic": "HTML",
+    "q": "Atrybut action w <form> to:",
+    "opts": [
+      "nazwa przycisku",
+      "adres, dokąd wysłać dane",
+      "typ enctype",
+      "metoda HTTP"
+    ],
+    "a": 1,
+    "why": "action = URL docelowy."
+  },
+  {
+    "topic": "HTML",
+    "q": "Do osadzenia strony w stronie służy:",
+    "opts": [
+      "<iframe>",
+      "<object html> tylko",
+      "<embed page>",
+      "<frame> zawsze"
+    ],
+    "a": 0,
+    "why": "iframe = inline frame."
+  },
+  {
+    "topic": "HTML",
+    "q": "Znacznik <meta name=\"viewport\"...> służy do:",
+    "opts": [
+      "SEO tylko",
+      "języka PHP",
+      "koloru motywu",
+      "dostosowania strony do urządzeń mobilnych"
+    ],
+    "a": 3,
+    "why": "Viewport = skalowanie na telefonie."
+  },
+  {
+    "topic": "HTML",
+    "q": "Ścieżka względna \"img/a.png\" oznacza:",
+    "opts": [
+      "plik na innym serwerze",
+      "tylko z dysku C:",
+      "bazę danych",
+      "plik względem bieżącego dokumentu"
+    ],
+    "a": 3,
+    "why": "Względna = względem lokalizacji HTML."
+  },
+  {
+    "topic": "HTML",
+    "q": "Ścieżka absolutna zaczyna się zwykle od:",
+    "opts": [
+      "file",
+      "../",
+      "./tylko",
+      "http:// lub /"
+    ],
+    "a": 3,
+    "why": "http(s):// albo / od roota serwera."
+  },
+  {
+    "topic": "CSS",
+    "q": "Kolor tekstu ustawiasz właściwością:",
+    "opts": [
+      "text-color",
+      "foreground",
+      "font-color",
+      "color"
+    ],
+    "a": 3,
+    "why": "Właściwość to color."
+  },
+  {
+    "topic": "CSS",
+    "q": "Tło elementu to:",
+    "opts": [
+      "color",
+      "background-color",
+      "bg",
+      "fill"
+    ],
+    "a": 1,
+    "why": "background-color."
+  },
+  {
+    "topic": "CSS",
+    "q": "Wewnętrzny odstęp (w środku ramki) to:",
+    "opts": [
+      "padding",
+      "border",
+      "outline",
+      "margin"
+    ],
+    "a": 0,
+    "why": "padding = wewnątrz."
+  },
+  {
+    "topic": "CSS",
+    "q": "Zewnętrzny odstęp (na zewnątrz ramki) to:",
+    "opts": [
+      "spacing",
+      "gap tylko",
+      "margin",
+      "padding"
+    ],
+    "a": 2,
+    "why": "margin = na zewnątrz."
+  },
+  {
+    "topic": "CSS",
+    "q": "padding-top ustawia:",
+    "opts": [
+      "pozycję",
+      "zewnętrzny górny margines",
+      "grubość ramki",
+      "wewnętrzny górny odstęp"
+    ],
+    "a": 3,
+    "why": "padding = wewnątrz, top = góra."
+  },
+  {
+    "topic": "CSS",
+    "q": "margin: 10px 20px oznacza:",
+    "opts": [
+      "góra/dół 10, lewo/prawo 20",
+      "lewo 10, prawo 20",
+      "błąd",
+      "wszystkie 10, potem 20"
+    ],
+    "a": 0,
+    "why": "2 wartości: pion, poziom."
+  },
+  {
+    "topic": "CSS",
+    "q": "border: 1px solid black to:",
+    "opts": [
+      "cień",
+      "padding",
+      "tylko kolor",
+      "grubość + styl + kolor ramki"
+    ],
+    "a": 3,
+    "why": "Skrót border."
+  },
+  {
+    "topic": "CSS",
+    "q": "float: left ustawia blok:",
+    "opts": [
+      "z lewej, tekst może opływać",
+      "jako flex",
+      "w środku",
+      "na dole"
+    ],
+    "a": 0,
+    "why": "Float wypycha w bok, treść opływa."
+  },
+  {
+    "topic": "CSS",
+    "q": "Aby wyśrodkować blok o znanej szerokości:",
+    "opts": [
+      "text-align: center na nim",
+      "margin-left/right: auto",
+      "align: middle",
+      "float: center"
+    ],
+    "a": 1,
+    "why": "margin: 0 auto przy ustalonej width."
+  },
+  {
+    "topic": "CSS",
+    "q": "text-align: center działa na:",
+    "opts": [
+      "pozycji absolute",
+      "blokach float",
+      "marginach",
+      "treści inline / tekście w bloku"
+    ],
+    "a": 3,
+    "why": "Wyrównuje tekst/inline content."
+  },
+  {
+    "topic": "CSS",
+    "q": "Selektor .btn wybiera:",
+    "opts": [
+      "klasę btn",
+      "element btn",
+      "id btn",
+      "atrybut btn"
+    ],
+    "a": 0,
+    "why": "Kropka = class."
+  },
+  {
+    "topic": "CSS",
+    "q": "Selektor #menu wybiera:",
+    "opts": [
+      "id menu",
+      "znacznik menu",
+      "klasę menu",
+      "wszystkie menu"
+    ],
+    "a": 0,
+    "why": "Hash = id."
+  },
+  {
+    "topic": "CSS",
+    "q": "Selektor p wybiera:",
+    "opts": [
+      "tylko pierwszy p",
+      "wszystkie znaczniki <p>",
+      "id p",
+      "klasę p"
+    ],
+    "a": 1,
+    "why": "Bez kropki/hash = nazwa tagu."
+  },
+  {
+    "topic": "CSS",
+    "q": "a:hover oznacza odnośnik:",
+    "opts": [
+      "odwiedzony",
+      "z focus",
+      "gdy kursor nad nim",
+      "aktywny przy kliknięciu"
+    ],
+    "a": 2,
+    "why": ":hover = najazd myszy."
+  },
+  {
+    "topic": "CSS",
+    "q": "a:visited to odnośnik:",
+    "opts": [
+      "już odwiedzony",
+      "jeszcze nieodwiedzony",
+      "z focus",
+      "uszkodzony"
+    ],
+    "a": 0,
+    "why": ":visited = był klikany."
+  },
+  {
+    "topic": "CSS",
+    "q": "a:link to odnośnik:",
+    "opts": [
+      "hover",
+      "jeszcze nieodwiedzony",
+      "button",
+      "odwiedzony"
+    ],
+    "a": 1,
+    "why": ":link = nieodwiedzony."
+  },
+  {
+    "topic": "CSS",
+    "q": "display: none powoduje:",
+    "opts": [
+      "całkowite usunięcie z układu",
+      "float",
+      "niewidoczność, ale miejsce zostaje",
+      "przezroczystość 50%"
+    ],
+    "a": 0,
+    "why": "none = brak w layoutcie."
+  },
+  {
+    "topic": "CSS",
+    "q": "visibility: hidden powoduje:",
+    "opts": [
+      "display flex",
+      "skalowanie 0",
+      "zniknięcie z layoutu",
+      "niewidoczność, miejsce zostaje"
+    ],
+    "a": 3,
+    "why": "hidden zostawia \"dziurę\"."
+  },
+  {
+    "topic": "CSS",
+    "q": "position: relative oznacza:",
+    "opts": [
+      "względem rodzica absolute",
+      "względem okna",
+      "fixed",
+      "względem normalnej pozycji elementu"
+    ],
+    "a": 3,
+    "why": "Przesuwasz od miejsca w flow."
+  },
+  {
+    "topic": "CSS",
+    "q": "position: absolute pozycjonuje względem:",
+    "opts": [
+      "sąsiada",
+      "viewport zawsze",
+      "najbliższego positioned ancestor",
+      "tylko body"
+    ],
+    "a": 2,
+    "why": "Szuka relative/absolute/fixed rodzica."
+  },
+  {
+    "topic": "CSS",
+    "q": "position: fixed oznacza:",
+    "opts": [
+      "jak static",
+      "jak sticky bez scroll",
+      "przyklejenie do okna przeglądarki",
+      "przyklejenie do rodzica"
+    ],
+    "a": 2,
+    "why": "Fixed = względem viewport."
+  },
+  {
+    "topic": "CSS",
+    "q": "flexbox włączasz przez:",
+    "opts": [
+      "display: flex",
+      "float: flex",
+      "position: flex",
+      "display: block"
+    ],
+    "a": 0,
+    "why": "display: flex na kontenerze."
+  },
+  {
+    "topic": "CSS",
+    "q": "justify-content w flex ustawia:",
+    "opts": [
+      "oś główną (głównie poziomo w row)",
+      "kolor",
+      "z-index",
+      "oś poprzeczną"
+    ],
+    "a": 0,
+    "why": "Główna oś rozkładu."
+  },
+  {
+    "topic": "CSS",
+    "q": "align-items w flex ustawia:",
+    "opts": [
+      "oś główną",
+      "margin",
+      "oś poprzeczną",
+      "gap tylko w grid"
+    ],
+    "a": 2,
+    "why": "Wyrównanie w poprzek."
+  },
+  {
+    "topic": "CSS",
+    "q": "font-size ustawia:",
+    "opts": [
+      "grubość",
+      "rodzinę czcionki",
+      "interlinię",
+      "rozmiar tekstu"
+    ],
+    "a": 3,
+    "why": "Rozmiar fontu."
+  },
+  {
+    "topic": "CSS",
+    "q": "font-weight: bold to:",
+    "opts": [
+      "kapitaliki",
+      "kursywa",
+      "podkreślenie",
+      "pogrubienie"
+    ],
+    "a": 3,
+    "why": "Grubość pisma."
+  },
+  {
+    "topic": "CSS",
+    "q": "text-decoration: underline to:",
+    "opts": [
+      "przekreślenie",
+      "nadkreślenie",
+      "podkreślenie",
+      "brak ozdób"
+    ],
+    "a": 2,
+    "why": "underline = podkreślenie."
+  },
+  {
+    "topic": "CSS",
+    "q": "text-decoration: overline to:",
+    "opts": [
+      "podkreślenie",
+      "cień tekstu",
+      "nadkreślenie",
+      "przekreślenie"
+    ],
+    "a": 2,
+    "why": "overline = linia nad tekstem."
+  },
+  {
+    "topic": "CSS",
+    "q": "word-spacing zwiększa:",
+    "opts": [
+      "interlinię",
+      "padding",
+      "odstęp między literami",
+      "odstęp między wyrazami"
+    ],
+    "a": 3,
+    "why": "Odstępy między słowami."
+  },
+  {
+    "topic": "CSS",
+    "q": "letter-spacing zwiększa:",
+    "opts": [
+      "margin",
+      "line-height",
+      "odstęp między wyrazami",
+      "odstęp między literami"
+    ],
+    "a": 3,
+    "why": "Tracking liter."
+  },
+  {
+    "topic": "CSS",
+    "q": "line-height to:",
+    "opts": [
+      "interlinia / wysokość wiersza",
+      "border",
+      "szerokość linii",
+      "długość tekstu"
+    ],
+    "a": 0,
+    "why": "Odstęp pionowy wierszy."
+  },
+  {
+    "topic": "CSS",
+    "q": "width: 100% oznacza:",
+    "opts": [
+      "całą szerokość kontenera",
+      "100px",
+      "viewport zawsze",
+      "auto"
+    ],
+    "a": 0,
+    "why": "Procent względem rodzica."
+  },
+  {
+    "topic": "CSS",
+    "q": "box-sizing: border-box oznacza, że width:",
+    "opts": [
+      "zawiera padding i border",
+      "ignoruje margin",
+      "tylko content",
+      "nie liczy paddingu/borderu"
+    ],
+    "a": 0,
+    "why": "border-box = wygodniejszy model pudełka."
+  },
+  {
+    "topic": "CSS",
+    "q": "z-index działa przy:",
+    "opts": [
+      "tylko inline",
+      "tylko float",
+      "static",
+      "position innym niż static (i flex/grid items)"
+    ],
+    "a": 3,
+    "why": "Potrzebny stacking context / positioned."
+  },
+  {
+    "topic": "CSS",
+    "q": "Selektor div p wybiera:",
+    "opts": [
+      "tylko bezpośrednie dziecko",
+      "div o klasie p",
+      "p obok div",
+      "p będące potomkiem div"
+    ],
+    "a": 3,
+    "why": "Descendant selector."
+  },
+  {
+    "topic": "CSS",
+    "q": "Selektor div > p wybiera:",
+    "opts": [
+      "id",
+      "wszystkich potomków p",
+      "sąsiadów",
+      "tylko bezpośrednie dzieci p w div"
+    ],
+    "a": 3,
+    "why": "Child combinator."
+  },
+  {
+    "topic": "CSS",
+    "q": "Selektor h1, h2 wybiera:",
+    "opts": [
+      "błąd",
+      "h1 o klasie h2",
+      "h1 oraz h2",
+      "h1 wewnątrz h2"
+    ],
+    "a": 2,
+    "why": "Lista selektorów — oba."
+  },
+  {
+    "topic": "CSS",
+    "q": "opacity: 0.5 to:",
+    "opts": [
+      "blur",
+      "50% przezroczystości",
+      "ukrycie display none",
+      "skala 50%"
+    ],
+    "a": 1,
+    "why": "Przezroczystość całego elementu."
+  },
+  {
+    "topic": "CSS",
+    "q": "overflow: hidden robi:",
+    "opts": [
+      "scroll",
+      "zawsze pokazuje scrollbary",
+      "float clear",
+      "obcina wystającą treść"
+    ],
+    "a": 3,
+    "why": "Ukrywa overflow."
+  },
+  {
+    "topic": "CSS",
+    "q": "Jednostka rem jest względna do:",
+    "opts": [
+      "rodzica elementu",
+      "line-height",
+      "szerokości viewport",
+      "font-size root (html)"
+    ],
+    "a": 3,
+    "why": "rem = root em."
+  },
+  {
+    "topic": "CSS",
+    "q": "Jednostka em jest względna do:",
+    "opts": [
+      "viewport",
+      "root zawsze",
+      "font-size elementu (dziedziczonego)",
+      "px stałych"
+    ],
+    "a": 2,
+    "why": "em zależy od lokalnego font-size."
+  },
+  {
+    "topic": "CSS",
+    "q": "vh oznacza:",
+    "opts": [
+      "wysokość rodzica",
+      "line-height",
+      "1% szerokości",
+      "1% wysokości viewport"
+    ],
+    "a": 3,
+    "why": "viewport height."
+  },
+  {
+    "topic": "CSS",
+    "q": "vw oznacza:",
+    "opts": [
+      "1% szerokości viewport",
+      "font",
+      "width rodzica",
+      "1% wysokości"
+    ],
+    "a": 0,
+    "why": "viewport width."
+  },
+  {
+    "topic": "CSS",
+    "q": "Aby usunąć podkreślenie linków:",
+    "opts": [
+      "a-style: plain",
+      "border: none",
+      "text-decoration: none",
+      "underline: 0"
+    ],
+    "a": 2,
+    "why": "text-decoration: none na a."
+  },
+  {
+    "topic": "CSS",
+    "q": "background-image ustawia:",
+    "opts": [
+      "border image obowiązkowo",
+      "obraz tła",
+      "favicon",
+      "kolor tła tylko"
+    ],
+    "a": 1,
+    "why": "url(...) jako tło."
+  },
+  {
+    "topic": "CSS",
+    "q": "background-size: cover oznacza:",
+    "opts": [
+      "100px",
+      "wypełnij obszar, może przyciąć",
+      "kafelek",
+      "zmniejsz bez przycinania contain"
+    ],
+    "a": 1,
+    "why": "cover wypełnia, może uciąć."
+  },
+  {
+    "topic": "CSS",
+    "q": "Pseudoelement ::before wstawia:",
+    "opts": [
+      "treść przed zawartością elementu",
+      "klasę",
+      "pierwsze dziecko DOM",
+      "hover"
+    ],
+    "a": 0,
+    "why": "Generated content przed."
+  },
+  {
+    "topic": "CSS",
+    "q": "media query @media (max-width: 600px) działa gdy:",
+    "opts": [
+      "szerokość viewport ≤ 600px",
+      "ekran szerszy niż 600",
+      "tylko drukarka",
+      "zawsze"
+    ],
+    "a": 0,
+    "why": "max-width = do 600 włącznie."
+  },
+  {
+    "topic": "CSS",
+    "q": "Kolor #FF0000 to:",
+    "opts": [
+      "zielony",
+      "niebieski",
+      "żółty",
+      "czerwony"
+    ],
+    "a": 3,
+    "why": "FF w kanale R."
+  },
+  {
+    "topic": "CSS",
+    "q": "rgb(0, 255, 0) to:",
+    "opts": [
+      "zielony",
+      "czarny",
+      "niebieski",
+      "czerwony"
+    ],
+    "a": 0,
+    "why": "Pełny G."
+  },
+  {
+    "topic": "CSS",
+    "q": "Aby wyczyścić float po floatujących dzieciach, często używasz:",
+    "opts": [
+      "opacity: 1",
+      "overflow: hidden / clearfix",
+      "display: inline",
+      "z-index: 0"
+    ],
+    "a": 1,
+    "why": "Clearfix lub overflow na rodzicu."
+  },
+  {
+    "topic": "CSS",
+    "q": "list-style-type: none usuwa:",
+    "opts": [
+      "border li",
+      "punktory/numery listy",
+      "marginesy ul",
+      "padding html"
+    ],
+    "a": 1,
+    "why": "Bez markerów listy."
+  },
+  {
+    "topic": "CSS",
+    "q": "cursor: pointer zmienia kursor na:",
+    "opts": [
+      "czekanie",
+      "tekstowy",
+      "rączkę (jak link)",
+      "krzyżyk"
+    ],
+    "a": 2,
+    "why": "Typowy kursor klikalny."
+  },
+  {
+    "topic": "CSS",
+    "q": "transition: 0.3s all ułatwia:",
+    "opts": [
+      "HTTP",
+      "float",
+      "SEO",
+      "animację zmiany właściwości"
+    ],
+    "a": 3,
+    "why": "Płynne przejścia CSS."
+  },
+  {
+    "topic": "CSS",
+    "q": "grid włączasz przez:",
+    "opts": [
+      "position: grid",
+      "display: table-grid",
+      "display: grid",
+      "float: grid"
+    ],
+    "a": 2,
+    "why": "display: grid."
+  },
+  {
+    "topic": "CSS",
+    "q": "gap w flex/grid to:",
+    "opts": [
+      "border",
+      "odstęp między elementami",
+      "margines zewnętrzny rodzica",
+      "padding pierwszego"
+    ],
+    "a": 1,
+    "why": "Odstępy między trackami/itemami."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Zmienne let/const deklarujesz:",
+    "opts": [
+      "tylko na początku pliku",
+      "tylko po type=",
+      "zawsze z $",
+      "gdy są potrzebne w bloku"
+    ],
+    "a": 3,
+    "why": "Współczesny JS: deklaracja w miejscu użycia."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "const oznacza:",
+    "opts": [
+      "wiązanie, którego nie przypiszesz ponownie",
+      "zmienną zawsze number",
+      "stałą głęboko zamrożoną zawsze",
+      "tylko w HTML"
+    ],
+    "a": 0,
+    "why": "Nie zrobisz ponownego przypisania do const."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Różnica == i === :",
+    "opts": [
+      "=== porównuje też typ (bez koercji)",
+      "== jest szybsze zawsze",
+      "=== tylko dla string",
+      "brak"
+    ],
+    "a": 0,
+    "why": "=== strict equality."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "alert() pokazuje:",
+    "opts": [
+      "true/false confirm",
+      "log w konsoli",
+      "okno z komunikatem",
+      "pole do wpisania"
+    ],
+    "a": 2,
+    "why": "Tylko komunikat OK."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "prompt() służy do:",
+    "opts": [
+      "pobrania tekstu od użytkownika",
+      "potwierdzenia OK/Anuluj bez tekstu",
+      "samego komunikatu",
+      "zapisu pliku"
+    ],
+    "a": 0,
+    "why": "Zwraca wpisany string lub null."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "confirm() zwraca:",
+    "opts": [
+      "DOM element",
+      "string",
+      "true/false",
+      "number"
+    ],
+    "a": 2,
+    "why": "OK → true, Anuluj → false."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "document.getElementById(\"x\") zwraca:",
+    "opts": [
+      "jeden element o id x lub null",
+      "zawsze string",
+      "listę elementów",
+      "klasę x"
+    ],
+    "a": 0,
+    "why": "Id jest unikalne."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "querySelector(\".btn\") zwraca:",
+    "opts": [
+      "NodeList wszystkich",
+      "tablicę zawsze",
+      "pierwszy pasujący element",
+      "wszystkie .btn"
+    ],
+    "a": 2,
+    "why": "Pierwszy match."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "querySelectorAll(\"li\") zwraca:",
+    "opts": [
+      "null",
+      "string HTML",
+      "jeden li",
+      "NodeList wszystkich li"
+    ],
+    "a": 3,
+    "why": "Wszystkie dopasowania."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Aby zmienić tekst elementu, często używasz:",
+    "opts": [
+      "document.write tylko",
+      "element.value dla div",
+      "alert",
+      "textContent lub innerHTML"
+    ],
+    "a": 3,
+    "why": "textContent bezpieczniejszy; innerHTML interpretuje HTML."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "style.backgroundColor odpowiada CSS:",
+    "opts": [
+      "background-color",
+      "color",
+      "bg-color",
+      "backgroundColor w CSS"
+    ],
+    "a": 0,
+    "why": "W JS camelCase zamiast myślników."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "addEventListener(\"click\", fn) :",
+    "opts": [
+      "podpina funkcję pod zdarzenie",
+      "tylko w HTML onclick",
+      "usuwa element",
+      "ładuje CSS"
+    ],
+    "a": 0,
+    "why": "Nowoczesne podpinanie eventów."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Wartość input type=\"text\" czytasz przez:",
+    "opts": [
+      "input.value",
+      "input.src",
+      "input.text",
+      "input.innerHTML"
+    ],
+    "a": 0,
+    "why": "value dla pól formularza."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Checkbox zaznaczony sprawdzasz:",
+    "opts": [
+      "box.selected",
+      "box.checked",
+      "box.value === true",
+      "box.on"
+    ],
+    "a": 1,
+    "why": "Właściwość checked."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Number(\"10\") zwraca:",
+    "opts": [
+      "NaN zawsze",
+      "true",
+      "string \"10\"",
+      "liczbę 10"
+    ],
+    "a": 3,
+    "why": "Konwersja na number."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "\"10\" + 5 w JS daje:",
+    "opts": [
+      "error",
+      "15",
+      "\"105\"",
+      "NaN"
+    ],
+    "a": 2,
+    "why": "+ z stringiem łączy tekstowo."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "\"10\" - 5 w JS daje:",
+    "opts": [
+      "error",
+      "\"10-5\"",
+      "\"105\"",
+      "5"
+    ],
+    "a": 3,
+    "why": "- wymusza liczbę."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Aby zsumować wartości checkboxów, najpierw:",
+    "opts": [
+      "użyj + na stringach value",
+      "użyj alert",
+      "zamień value na Number",
+      "użyj float CSS"
+    ],
+    "a": 2,
+    "why": "value jest tekstem — Number()/parseFloat."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "createElement(\"li\") tworzy:",
+    "opts": [
+      "comment",
+      "tylko string",
+      "element w pamięci, trzeba appendChild",
+      "element w DOM drzewie od razu widoczny"
+    ],
+    "a": 2,
+    "why": "Potem append do rodzica."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "appendChild dodaje:",
+    "opts": [
+      "przed pierwszym dzieckiem zawsze",
+      "jako ostatnie dziecko",
+      "rodzeństwo obok body",
+      "atrybut"
+    ],
+    "a": 1,
+    "why": "Dokłada na koniec dzieci."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "innerHTML = \"\" na liście:",
+    "opts": [
+      "ukrywa CSS",
+      "czyści zawartość dzieci",
+      "resetuje id",
+      "usuwa węzeł listy"
+    ],
+    "a": 1,
+    "why": "Pusty HTML środka."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Aby ukryć blok w JS:",
+    "opts": [
+      "element.style.display = \"none\"",
+      "element.src = null",
+      "element.float = \"hide\"",
+      "element.hiddenColor = 0"
+    ],
+    "a": 0,
+    "why": "display none."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Pułapka: style.display odczytuje:",
+    "opts": [
+      "computed zawsze jako none",
+      "tylko inline / ustawiony skryptem",
+      "classList",
+      "styl z pliku CSS zawsze"
+    ],
+    "a": 1,
+    "why": "CSS z pliku nie widać w element.style."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "tablica.length zwraca:",
+    "opts": [
+      "ostatni indeks",
+      "liczbę elementów",
+      "max value",
+      "sumę"
+    ],
+    "a": 1,
+    "why": "Długość tablicy."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Pętla for (let i=0; i<n; i++) wykonuje się:",
+    "opts": [
+      "n razy dla i=0..n-1",
+      "n+1 razy",
+      "nieskończenie",
+      "n-1"
+    ],
+    "a": 0,
+    "why": "Gdy i < n."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "for (i=2; i<12; i+=2) wypisze ile liczb?",
+    "opts": [
+      "5",
+      "6",
+      "10",
+      "12"
+    ],
+    "a": 1,
+    "why": "2,4,6,8,10 — sześć wartości (<12)."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "switch z case \"10\" przy x=10 (number):",
+    "opts": [
+      "wykona default zawsze",
+      "nie wejdzie (strict typ)",
+      "zawsze wejdzie",
+      "rzuci błąd"
+    ],
+    "a": 1,
+    "why": "switch używa ===."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "typeof null w JS to historycznie:",
+    "opts": [
+      "\"object\"",
+      "\"number\"",
+      "\"undefined\"",
+      "null"
+    ],
+    "a": 0,
+    "why": "Znany quirk: typeof null === \"object\"."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Funkcję deklarujesz słowem:",
+    "opts": [
+      "method",
+      "def",
+      "function / strzałka =>",
+      "fun"
+    ],
+    "a": 2,
+    "why": "function foo(){} lub const foo = () => {}."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "return w funkcji:",
+    "opts": [
+      "wypisuje na stronę",
+      "zwraca wartość do wywołującego",
+      "tworzy zmienną globalną",
+      "kończy program zawsze"
+    ],
+    "a": 1,
+    "why": "Oddaje wynik."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Na zdarzenie submit formularza często wołasz:",
+    "opts": [
+      "location.back()",
+      "e.preventDefault()",
+      "form.stop()",
+      "e.reload()"
+    ],
+    "a": 1,
+    "why": "Żeby strona się nie przeładowała."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "localStorage przechowuje dane:",
+    "opts": [
+      "tylko do zamknięcia karty session",
+      "trwale w przeglądarce (per origin)",
+      "w CSS",
+      "na serwerze PHP"
+    ],
+    "a": 1,
+    "why": "Key-value w przeglądarce."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "JSON.stringify służy do:",
+    "opts": [
+      "parsowania JSON na obiekt",
+      "eval",
+      "obiektu/tablicy na tekst JSON",
+      "fetch"
+    ],
+    "a": 2,
+    "why": "Serializacja."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "JSON.parse służy do:",
+    "opts": [
+      "XML",
+      "CSS",
+      "tekstu JSON → obiekt",
+      "obiekt → tekst"
+    ],
+    "a": 2,
+    "why": "Deserializacja."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "classList.add(\"active\") :",
+    "opts": [
+      "dodaje klasę CSS",
+      "ustawia id",
+      "zmienia tag",
+      "usuwa styl inline"
+    ],
+    "a": 0,
+    "why": "Dodaje klasę bez kasowania innych."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "setAttribute(\"src\", url) ustawia:",
+    "opts": [
+      "header HTTP",
+      "tekst content",
+      "atrybut HTML",
+      "cookie"
+    ],
+    "a": 2,
+    "why": "Atrybut elementu."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Math.random() zwraca:",
+    "opts": [
+      "losowy string",
+      "integer 0..100",
+      "float od 0 włącznie do 1 wyłącznie",
+      "zawsze 0.5"
+    ],
+    "a": 2,
+    "why": "[0, 1)."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Math.floor(3.9) to:",
+    "opts": [
+      "4",
+      "3",
+      "3.9",
+      "error"
+    ],
+    "a": 1,
+    "why": "Zaokrąglenie w dół."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Array.push dodaje element:",
+    "opts": [
+      "na początek",
+      "w środek",
+      "na koniec",
+      "usuwa"
+    ],
+    "a": 2,
+    "why": "Na koniec tablicy."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "isNaN(Number(\"abc\")) jest:",
+    "opts": [
+      "false",
+      "error",
+      "0",
+      "true"
+    ],
+    "a": 3,
+    "why": "\"abc\" → NaN."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Template string używa:",
+    "opts": [
+      "sprintf",
+      "zwykłych cudzysłowów \" \"",
+      "tylko +",
+      "backticków `Hello ${x}`"
+    ],
+    "a": 3,
+    "why": "Backticks + ${}."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "null i undefined:",
+    "opts": [
+      "to to samo zawsze",
+      "różne: brak wartości vs niezainicjowane",
+      "oba object user",
+      "oba number"
+    ],
+    "a": 1,
+    "why": "Różne pojęcia."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Strict mode \"use strict\":",
+    "opts": [
+      "włącza jQuery",
+      "zaostrza reguły języka",
+      "tylko w Node",
+      "wyłącza błędy"
+    ],
+    "a": 1,
+    "why": "Więcej wyjątków zamiast cichego fail."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "DOMContentLoaded oznacza:",
+    "opts": [
+      "CSSOM only",
+      "unload",
+      "pełne załadowanie obrazków",
+      "sparsowane DOM, można czytać elementy"
+    ],
+    "a": 3,
+    "why": "Bezpieczny moment na getElementById."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Aby zmienić obrazek w <img>:",
+    "opts": [
+      "img.src = \"nowy.png\"",
+      "img.href = ...",
+      "img.value = ...",
+      "img.innerHTML = url"
+    ],
+    "a": 0,
+    "why": "Właściwość src."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Walidacja: najpierw sprawdzasz puste pola, potem porównanie haseł, bo:",
+    "opts": [
+      "dwa puste są \"równe\" i fałszywie przejdą",
+      "szybciej sieć",
+      "tak każe CSS",
+      "alert nie działa inaczej"
+    ],
+    "a": 0,
+    "why": "Kolejność warunków ma znaczenie."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "element.onclick = fn vs addEventListener:",
+    "opts": [
+      "onclick jest jedynym poprawnym na egzaminie",
+      "onclick pozwala wiele handlerów łatwiej",
+      "addEventListener pozwala wiele listenerów",
+      "addEventListener nie działa na button"
+    ],
+    "a": 2,
+    "why": "addEventListener nie nadpisuje innych."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Pętla while (warunek) {..} działa dopóki:",
+    "opts": [
+      "warunek false",
+      "raz zawsze",
+      "warunek true",
+      "i < length"
+    ],
+    "a": 2,
+    "why": "Dopóki warunek prawdziwy."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "break w pętli:",
+    "opts": [
+      "restartuje JS",
+      "robi continue",
+      "kończy całą funkcję",
+      "wychodzi z bieżącej pętli"
+    ],
+    "a": 3,
+    "why": "Przerywa pętlę."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "continue w pętli:",
+    "opts": [
+      "jak break",
+      "usuwa element",
+      "pomija resztę iteracji, idzie do następnej",
+      "kończy program"
+    ],
+    "a": 2,
+    "why": "Następna iteracja."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "map na tablicy zwraca:",
+    "opts": [
+      "tę samą tablicę zmodyfikowaną always",
+      "tylko forEach alias",
+      "number",
+      "nową tablicę po transformacji"
+    ],
+    "a": 3,
+    "why": "Nowa tablica wyników."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "filter zostawia elementy gdy callback zwraca:",
+    "opts": [
+      "truthy",
+      "indeks",
+      "null",
+      "false"
+    ],
+    "a": 0,
+    "why": "Truthy = zostaje."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Aby pobrać wybrane radio:",
+    "opts": [
+      "querySelector form",
+      "form.radioValue magiczne",
+      "zawsze getElementById pierwszego",
+      "document.getElementsByName + checked"
+    ],
+    "a": 3,
+    "why": "Szukasz checked w name."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "parseInt(\"08\", 10) — po co radix 10?",
+    "opts": [
+      "szybciej",
+      "żeby nie interpretować jako ósemkowego w starych silnikach",
+      "wymóg HTML",
+      "dla float"
+    ],
+    "a": 1,
+    "why": "Jawna podstawa dziesiętna."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Na egzaminie nazwy zmiennych powinny być:",
+    "opts": [
+      "a,b,c",
+      "znaczące (po polsku lub angielsku)",
+      "tylko angielskie jednoliterowe",
+      "zaczynać od cyfry"
+    ],
+    "a": 1,
+    "why": "Kryterium nazewnictwa w arkuszach."
+  },
+  {
+    "topic": "HTML",
+    "q": "Znacznik <section> służy do:",
+    "opts": [
+      "skryptów",
+      "grupowania tematycznej sekcji treści",
+      "tylko stylu",
+      "meta"
+    ],
+    "a": 1,
+    "why": "Semantyczna sekcja."
+  },
+  {
+    "topic": "HTML",
+    "q": "Atrybut disabled na button:",
+    "opts": [
+      "ukrywa CSS",
+      "wysyła wartość",
+      "wyłącza interakcję",
+      "resetuje form"
+    ],
+    "a": 2,
+    "why": "Nieklikalny."
+  },
+  {
+    "topic": "HTML",
+    "q": "enctype=\"multipart/form-data\" potrzebne gdy:",
+    "opts": [
+      "tylko tekst GET",
+      "wysyłasz pliki",
+      "canvas",
+      "CSS"
+    ],
+    "a": 1,
+    "why": "Upload plików."
+  },
+  {
+    "topic": "HTML",
+    "q": "<datalist> współpracuje z:",
+    "opts": [
+      "select only",
+      "textarea only",
+      "table",
+      "input + list=\"id\""
+    ],
+    "a": 3,
+    "why": "Podpowiedzi do input."
+  },
+  {
+    "topic": "HTML",
+    "q": "Znacznik <figure> + <figcaption>:",
+    "opts": [
+      "skrypt",
+      "ilustracja z podpisem",
+      "nawigacja",
+      "formularz"
+    ],
+    "a": 1,
+    "why": "Semantyka mediów."
+  },
+  {
+    "topic": "CSS",
+    "q": "min-height ustawia:",
+    "opts": [
+      "max wysokość",
+      "line-height",
+      "padding",
+      "minimalną wysokość"
+    ],
+    "a": 3,
+    "why": "Nie zejdzie poniżej."
+  },
+  {
+    "topic": "CSS",
+    "q": "max-width przydatne do:",
+    "opts": [
+      "ograniczenia szerokości na dużych ekranach",
+      "zmuszenia 100vw",
+      "z-index",
+      "float"
+    ],
+    "a": 0,
+    "why": "Responsywne ograniczenie."
+  },
+  {
+    "topic": "CSS",
+    "q": "object-fit: cover na img:",
+    "opts": [
+      "zmienia src",
+      "usuwa alt",
+      "zawsze letterbox",
+      "wypełnia box, może przyciąć"
+    ],
+    "a": 3,
+    "why": "Jak background-size cover."
+  },
+  {
+    "topic": "CSS",
+    "q": "Selektor [type=\"text\"] wybiera:",
+    "opts": [
+      "element z atrybutem type=text",
+      "klasę text",
+      "id text",
+      "pseudo"
+    ],
+    "a": 0,
+    "why": "Attribute selector."
+  },
+  {
+    "topic": "CSS",
+    "q": ":focus styluje element:",
+    "opts": [
+      "odwiedzony",
+      "pierwszy child",
+      "po hover",
+      "gdy ma fokus klawiatury/kliknięcia"
+    ],
+    "a": 3,
+    "why": "Dostępność formularzy."
+  },
+  {
+    "topic": "CSS",
+    "q": "flex-wrap: wrap pozwala:",
+    "opts": [
+      "uciąć items",
+      "kolumnę grid",
+      "przenieść elementy do kolejnego wiersza",
+      "absolute"
+    ],
+    "a": 2,
+    "why": "Zawijanie flex."
+  },
+  {
+    "topic": "CSS",
+    "q": "order w flex zmienia:",
+    "opts": [
+      "kolejność wizualną itemów",
+      "z-index stacking zawsze",
+      "HTML order w pliku",
+      "float"
+    ],
+    "a": 0,
+    "why": "Kolejność malowania flex."
+  },
+  {
+    "topic": "CSS",
+    "q": "text-transform: uppercase:",
+    "opts": [
+      "font-weight",
+      "zmienia plik",
+      "wyświetla kapitaliki",
+      "SVG"
+    ],
+    "a": 2,
+    "why": "Tylko wygląd."
+  },
+  {
+    "topic": "CSS",
+    "q": "box-shadow dodaje:",
+    "opts": [
+      "margin",
+      "outline obowiązkowy",
+      "cień wokół boxu",
+      "filter blur tekstu tylko"
+    ],
+    "a": 2,
+    "why": "Cień ramki/box."
+  },
+  {
+    "topic": "CSS",
+    "q": "filter: grayscale(1) na img:",
+    "opts": [
+      "usuwa obraz",
+      "mirror",
+      "odbarwia do szarości",
+      "skaluje"
+    ],
+    "a": 2,
+    "why": "Filtr CSS."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "String.prototype.includes(\"a\") sprawdza:",
+    "opts": [
+      "czy zawiera podciąg",
+      "regex only",
+      "startsWith alias",
+      "index === 0"
+    ],
+    "a": 0,
+    "why": "Zawieranie tekstu."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "trim() na stringu:",
+    "opts": [
+      "toLowerCase",
+      "usuwa wszystkie spacje w środku",
+      "usuwa spacje po bokach",
+      "split"
+    ],
+    "a": 2,
+    "why": "Krawędzie."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "split(\",\") z \"a,b\" daje:",
+    "opts": [
+      "2",
+      "\"a,b\"",
+      "[\"a\",\"b\"]",
+      "error"
+    ],
+    "a": 2,
+    "why": "Tablica części."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "join(\"-\") na [\"a\",\"b\"]:",
+    "opts": [
+      "\"a,b\"",
+      "[\"a-b\"]",
+      "\"a-b\"",
+      "ab"
+    ],
+    "a": 2,
+    "why": "Sklejenie separatorem."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Date.now() zwraca:",
+    "opts": [
+      "string daty lokalnej",
+      "obiekt Date",
+      "sekundy",
+      "ms od epoch"
+    ],
+    "a": 3,
+    "why": "Timestamp number."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "try {..} catch(e) {..} służy do:",
+    "opts": [
+      "CSS",
+      "HTTP headers",
+      "obsługi wyjątków",
+      "pętli"
+    ],
+    "a": 2,
+    "why": "Nie wywala całego skryptu."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "throw new Error(\"x\") :",
+    "opts": [
+      "alert",
+      "rzuca wyjątek",
+      "return",
+      "loguje cicho"
+    ],
+    "a": 1,
+    "why": "Rzucenie błędu."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "setTimeout(fn, 1000) :",
+    "opts": [
+      "jak for",
+      "co 1s w nieskończoność",
+      "blokuje UI synchronicznie zawsze",
+      "raz po ~1s"
+    ],
+    "a": 3,
+    "why": "Jednorazowe opóźnienie."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "setInterval(fn, 1000) :",
+    "opts": [
+      "fetch",
+      "tylko animacje CSS",
+      "powtarza co ~1s aż clearInterval",
+      "raz"
+    ],
+    "a": 2,
+    "why": "Powtarzalny timer."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "clearInterval(id) :",
+    "opts": [
+      "reset form",
+      "zatrzymuje interval",
+      "pauzuje setTimeout",
+      "czyści localStorage"
+    ],
+    "a": 1,
+    "why": "Stop powtarzania."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "event.target to:",
+    "opts": [
+      "element z listenerem zawsze",
+      "document",
+      "element, na który faktycznie kliknięto",
+      "window"
+    ],
+    "a": 2,
+    "why": "Źródło zdarzenia."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "event.currentTarget to:",
+    "opts": [
+      "jak target zawsze",
+      "body",
+      "element, na którym wisi listener",
+      "parentNode"
+    ],
+    "a": 2,
+    "why": "Element z handlerem."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Aby zablokować przycisk po kliknięciu:",
+    "opts": [
+      "btn.stop = true",
+      "btn.css = none",
+      "btn.readonly = 1",
+      "btn.disabled = true"
+    ],
+    "a": 3,
+    "why": "disabled."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "radio.value przy zaznaczonym:",
+    "opts": [
+      "true",
+      "index",
+      "wartość atrybutu value",
+      "zawsze \"on\""
+    ],
+    "a": 2,
+    "why": "value z HTML."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Na egzaminie galeria \"następny obraz\":",
+    "opts": [
+      "tylko CSS animation",
+      "float",
+      "PHP require",
+      "zmieniasz src i pilnujesz indeksu tablicy"
+    ],
+    "a": 3,
+    "why": "Indeks % length + src."
+  },
+  {
+    "topic": "SQL",
+    "q": "SELECT wybiera:",
+    "opts": [
+      "odczytuje dane",
+      "tworzy tabelę",
+      "nadaje uprawnienia",
+      "usuwa wiersze"
+    ],
+    "a": 0,
+    "why": "Odczyt."
+  },
+  {
+    "topic": "SQL",
+    "q": "WHERE filtruje:",
+    "opts": [
+      "wiersze według warunku",
+      "widoki tylko",
+      "indeksy",
+      "kolumny w SELECT listy"
+    ],
+    "a": 0,
+    "why": "Warunek wierszy."
+  },
+  {
+    "topic": "SQL",
+    "q": "INSERT INTO dodaje:",
+    "opts": [
+      "użytkownika systemu",
+      "indeks zawsze",
+      "kolumnę",
+      "wiersze danych"
+    ],
+    "a": 3,
+    "why": "Nowe rekordy."
+  },
+  {
+    "topic": "SQL",
+    "q": "UPDATE ... SET ... WHERE:",
+    "opts": [
+      "zmienia dane wierszy",
+      "GRANT",
+      "tworzy bazę",
+      "usuwa tabelę"
+    ],
+    "a": 0,
+    "why": "Modyfikacja."
+  },
+  {
+    "topic": "SQL",
+    "q": "DELETE FROM ... WHERE:",
+    "opts": [
+      "usuwa strukturę tabeli",
+      "usuwa wiersze",
+      "usuwa bazę",
+      "TRUNCATE synonim bez WHERE zawsze"
+    ],
+    "a": 1,
+    "why": "Kasowanie rekordów."
+  },
+  {
+    "topic": "SQL",
+    "q": "PRIMARY KEY to:",
+    "opts": [
+      "unikalny identyfikator wiersza",
+      "widok",
+      "klucz obcy",
+      "tylko tekst"
+    ],
+    "a": 0,
+    "why": "Klucz główny."
+  },
+  {
+    "topic": "SQL",
+    "q": "FOREIGN KEY wskazuje:",
+    "opts": [
+      "indeks FULLTEXT",
+      "na inną tabelę/kolumnę",
+      "trigger",
+      "tylko PRIMARY tej samej"
+    ],
+    "a": 1,
+    "why": "Relacja."
+  },
+  {
+    "topic": "SQL",
+    "q": "JOIN łączy:",
+    "opts": [
+      "użytkowników",
+      "pliki CSV",
+      "wiersze tabel po warunku",
+      "dwie bazy MySQL w jedną instalację"
+    ],
+    "a": 2,
+    "why": "Złączenie."
+  },
+  {
+    "topic": "SQL",
+    "q": "COUNT(*) zwraca:",
+    "opts": [
+      "liczbę wierszy",
+      "sumę kolumny",
+      "średnią",
+      "max"
+    ],
+    "a": 0,
+    "why": "Zliczanie."
+  },
+  {
+    "topic": "SQL",
+    "q": "DROP TABLE:",
+    "opts": [
+      "usuwa tabelę",
+      "GRANT",
+      "robi backup",
+      "czyści wiersze zostawiając strukturę"
+    ],
+    "a": 0,
+    "why": "Usuwa obiekt."
+  },
+  {
+    "topic": "PHP",
+    "q": "Zmienne w PHP zaczynają się od:",
+    "opts": [
+      "&",
+      "$",
+      "#",
+      "@"
+    ],
+    "a": 1,
+    "why": "$nazwa."
+  },
+  {
+    "topic": "PHP",
+    "q": "phpinfo() pokazuje:",
+    "opts": [
+      "konfigurację PHP",
+      "CSS",
+      "log MySQL",
+      "tylko wersję short"
+    ],
+    "a": 0,
+    "why": "Diagnozowanie serwera."
+  },
+  {
+    "topic": "PHP",
+    "q": "=== w PHP:",
+    "opts": [
+      "jak =",
+      "porównuje wartość i typ",
+      "przypisanie",
+      "tylko string"
+    ],
+    "a": 1,
+    "why": "Identyczność."
+  },
+  {
+    "topic": "PHP",
+    "q": "$_POST przechowuje:",
+    "opts": [
+      "sesję zawsze",
+      "dane z formularza POST",
+      "dane z URL query",
+      "ciasteczka"
+    ],
+    "a": 1,
+    "why": "Superglobal POST."
+  },
+  {
+    "topic": "PHP",
+    "q": "empty($x) jest true gdy m.in.:",
+    "opts": [
+      "nigdy dla \"0\"",
+      "tylko []",
+      "tylko null",
+      "\"0\" i 0 też bywają empty"
+    ],
+    "a": 3,
+    "why": "Uwaga na \"0\"."
+  },
+  {
+    "topic": "PHP",
+    "q": "mysqli służy do:",
+    "opts": [
+      "canvas",
+      "CSS grid",
+      "połączenia z MySQL",
+      "HTML"
+    ],
+    "a": 2,
+    "why": "API bazy."
+  },
+  {
+    "topic": "Praktyka",
+    "q": "Na egzaminie praktycznym INF.03 zwykle masz czas:",
+    "opts": [
+      "150 min",
+      "60 min",
+      "30 min",
+      "bez limitu"
+    ],
+    "a": 0,
+    "why": "Typowo 150 minut."
+  },
+  {
+    "topic": "Praktyka",
+    "q": "Rezultat \"skrypt\" bywa w:",
+    "opts": [
+      "tylko Python",
+      "JavaScript lub PHP (zależnie od arkusza)",
+      "tylko Pascal",
+      "tylko Java"
+    ],
+    "a": 1,
+    "why": "JS albo PHP."
+  },
+  {
+    "topic": "Praktyka",
+    "q": "Kryterium nazewnictwa zmiennych:",
+    "opts": [
+      "ignorowane",
+      "tylko angielski dozwolony",
+      "punktowane — nazwy znaczące",
+      "zakaz komentarzy"
+    ],
+    "a": 2,
+    "why": "W zasadach oceniania."
+  },
+  {
+    "topic": "Praktyka",
+    "q": "Komunikat walidacji z arkusza:",
+    "opts": [
+      "musi być w CSS",
+      "można parafrazować",
+      "lepiej literalnie jak w treści",
+      "tylko po angielsku"
+    ],
+    "a": 2,
+    "why": "Kryteria sprawdzają treść."
+  },
+  {
+    "topic": "Praktyka",
+    "q": "onclick w HTML vs addEventListener:",
+    "opts": [
+      "żaden",
+      "tylko addEventListener",
+      "tylko onclick punktowany",
+      "oba zwykle akceptowane, jeśli działa"
+    ],
+    "a": 3,
+    "why": "Działanie + język."
+  },
+  {
+    "topic": "Praktyka",
+    "q": "Pliki egzaminu zwykle obejmują:",
+    "opts": [
+      "tylko .py",
+      "tylko APK",
+      "tylko Word",
+      "HTML + CSS + JS/PHP (+ SQL)"
+    ],
+    "a": 3,
+    "why": "Front + skrypt + baza."
+  },
+  {
+    "topic": "CSS",
+    "q": "Poprawny zapis CSS ustawiający kolor tekstu:",
+    "opts": [
+      "set-color: value;",
+      "color: red;",
+      "text-color: red;",
+      "color = value;"
+    ],
+    "a": 1,
+    "why": "Właściwość CSS: color."
+  },
+  {
+    "topic": "CSS",
+    "q": "Poprawny zapis CSS ustawiający kolor tła:",
+    "opts": [
+      "set-background-color: value;",
+      "background-color: blue;",
+      "bg-color: blue;",
+      "background-color = value;"
+    ],
+    "a": 1,
+    "why": "Właściwość CSS: background-color."
+  },
+  {
+    "topic": "CSS",
+    "q": "Poprawny zapis CSS ustawiający rozmiar czcionki:",
+    "opts": [
+      "text-size: 16px;",
+      "font-size = value;",
+      "set-font-size: value;",
+      "font-size: 16px;"
+    ],
+    "a": 3,
+    "why": "Właściwość CSS: font-size."
+  },
+  {
+    "topic": "CSS",
+    "q": "Poprawny zapis CSS ustawiający rodzinę czcionki:",
+    "opts": [
+      "font-name: Arial;",
+      "set-font-family: value;",
+      "font-family: Arial, sans-serif;",
+      "font-family = value;"
+    ],
+    "a": 2,
+    "why": "Właściwość CSS: font-family."
+  },
+  {
+    "topic": "CSS",
+    "q": "Poprawny zapis CSS ustawiający kursywę:",
+    "opts": [
+      "font-style: italic;",
+      "set-font-style: value;",
+      "font-style = value;",
+      "text-style: italic;"
+    ],
+    "a": 0,
+    "why": "Właściwość CSS: font-style."
+  },
+  {
+    "topic": "CSS",
+    "q": "Poprawny zapis CSS ustawiający wyrównanie tekstu:",
+    "opts": [
+      "text-align = value;",
+      "text-align: right;",
+      "set-text-align: value;",
+      "align-text: right;"
+    ],
+    "a": 1,
+    "why": "Właściwość CSS: text-align."
+  },
+  {
+    "topic": "CSS",
+    "q": "Poprawny zapis CSS ustawiający zaokrąglenie rogów:",
+    "opts": [
+      "border-radius: 8px;",
+      "corner-radius: 8px;",
+      "border-radius = value;",
+      "set-border-radius: value;"
+    ],
+    "a": 0,
+    "why": "Właściwość CSS: border-radius."
+  },
+  {
+    "topic": "CSS",
+    "q": "Poprawny zapis CSS ustawiający przezroczystość:",
+    "opts": [
+      "transparent: 0.8;",
+      "opacity: 0.8;",
+      "opacity = value;",
+      "set-opacity: value;"
+    ],
+    "a": 1,
+    "why": "Właściwość CSS: opacity."
+  },
+  {
+    "topic": "CSS",
+    "q": "Poprawny zapis CSS ustawiający sposób wyświetlania:",
+    "opts": [
+      "display: inline-block;",
+      "display = value;",
+      "show: inline-block;",
+      "set-display: value;"
+    ],
+    "a": 0,
+    "why": "Właściwość CSS: display."
+  },
+  {
+    "topic": "CSS",
+    "q": "Poprawny zapis CSS ustawiający pozycjonowanie:",
+    "opts": [
+      "set-position: value;",
+      "position: relative;",
+      "placement: relative;",
+      "position = value;"
+    ],
+    "a": 1,
+    "why": "Właściwość CSS: position."
+  },
+  {
+    "topic": "HTML",
+    "q": "Semantyczny / poprawny znacznik do: nagłówek strony / sekcji:",
+    "opts": [
+      "<head>",
+      "<div class=\"x\"> jedyny poprawny",
+      "<span>",
+      "<header>"
+    ],
+    "a": 3,
+    "why": "<header> — nagłówek strony / sekcji. metadane dokumentu."
+  },
+  {
+    "topic": "HTML",
+    "q": "Semantyczny / poprawny znacznik do: stopkę:",
+    "opts": [
+      "<bottom>",
+      "<footer>",
+      "<div class=\"x\"> jedyny poprawny",
+      "<span>"
+    ],
+    "a": 1,
+    "why": "<footer> — stopkę. nie istnieje semantycznie."
+  },
+  {
+    "topic": "HTML",
+    "q": "Semantyczny / poprawny znacznik do: nawigację:",
+    "opts": [
+      "<navigation>",
+      "<nav>",
+      "<div class=\"x\"> jedyny poprawny",
+      "<span>"
+    ],
+    "a": 1,
+    "why": "<nav> — nawigację. nie jest standardowym tagiem."
+  },
+  {
+    "topic": "HTML",
+    "q": "Semantyczny / poprawny znacznik do: główną treść:",
+    "opts": [
+      "<content>",
+      "<main>",
+      "<span>",
+      "<div class=\"x\"> jedyny poprawny"
+    ],
+    "a": 1,
+    "why": "<main> — główną treść. nie jest standardowym tagiem."
+  },
+  {
+    "topic": "HTML",
+    "q": "Semantyczny / poprawny znacznik do: treść poboczną:",
+    "opts": [
+      "<sidebar>",
+      "<span>",
+      "<aside>",
+      "<div class=\"x\"> jedyny poprawny"
+    ],
+    "a": 2,
+    "why": "<aside> — treść poboczną. nie jest standardowym tagiem."
+  },
+  {
+    "topic": "HTML",
+    "q": "Semantyczny / poprawny znacznik do: przycisk:",
+    "opts": [
+      "<span>",
+      "<div class=\"x\"> jedyny poprawny",
+      "<btn>",
+      "<button>"
+    ],
+    "a": 3,
+    "why": "<button> — przycisk. nie jest tagiem HTML."
+  },
+  {
+    "topic": "HTML",
+    "q": "Semantyczny / poprawny znacznik do: etykietę pola:",
+    "opts": [
+      "<label>",
+      "<span>",
+      "<caption> dla input",
+      "<div class=\"x\"> jedyny poprawny"
+    ],
+    "a": 0,
+    "why": "<label> — etykietę pola. caption jest do tabel/figure."
+  },
+  {
+    "topic": "HTML",
+    "q": "Semantyczny / poprawny znacznik do: grupę pól formularza:",
+    "opts": [
+      "<div class=\"x\"> jedyny poprawny",
+      "<span>",
+      "<group>",
+      "<fieldset>"
+    ],
+    "a": 3,
+    "why": "<fieldset> — grupę pól formularza. nie ten tag."
+  },
+  {
+    "topic": "HTML",
+    "q": "Semantyczny / poprawny znacznik do: tytuł fieldset:",
+    "opts": [
+      "<label> zawsze",
+      "<legend>",
+      "<span>",
+      "<div class=\"x\"> jedyny poprawny"
+    ],
+    "a": 1,
+    "why": "<legend> — tytuł fieldset. legend opisuje fieldset."
+  },
+  {
+    "topic": "HTML",
+    "q": "Semantyczny / poprawny znacznik do: ciało tabeli:",
+    "opts": [
+      "<div class=\"x\"> jedyny poprawny",
+      "<tbody>",
+      "<span>",
+      "<body> w table"
+    ],
+    "a": 1,
+    "why": "<tbody> — ciało tabeli. body jest dokumentem."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Do pobrania po id użyjesz:",
+    "opts": [
+      "document.css",
+      "getElementByID",
+      "window.html",
+      "getElementById"
+    ],
+    "a": 3,
+    "why": "wielkość liter ma znaczenie."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Do pierwszego selektora CSS użyjesz:",
+    "opts": [
+      "querySelector",
+      "window.html",
+      "querySelect",
+      "document.css"
+    ],
+    "a": 0,
+    "why": "pełna nazwa querySelector."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Do podpięcia zdarzenia użyjesz:",
+    "opts": [
+      "addEventListener",
+      "window.html",
+      "attachEventListener",
+      "document.css"
+    ],
+    "a": 0,
+    "why": "standard to addEventListener."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Do utworzenia węzła użyjesz:",
+    "opts": [
+      "createElement",
+      "newElement",
+      "window.html",
+      "document.css"
+    ],
+    "a": 0,
+    "why": "document.createElement."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Do doklejenia dziecka użyjesz:",
+    "opts": [
+      "appendChild",
+      "document.css",
+      "addChild",
+      "window.html"
+    ],
+    "a": 0,
+    "why": "appendChild / append."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Do zablokowania domyślnej akcji użyjesz:",
+    "opts": [
+      "stopDefault",
+      "window.html",
+      "preventDefault",
+      "document.css"
+    ],
+    "a": 2,
+    "why": "e.preventDefault()."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Do ustawienia tekstu bez HTML użyjesz:",
+    "opts": [
+      "document.css",
+      "plainText",
+      "textContent",
+      "window.html"
+    ],
+    "a": 2,
+    "why": "textContent."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Do operacji na klasach użyjesz:",
+    "opts": [
+      "window.html",
+      "document.css",
+      "classList",
+      "classNames"
+    ],
+    "a": 2,
+    "why": "element.classList."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Do trwałego zapisu w przeglądarce użyjesz:",
+    "opts": [
+      "document.css",
+      "localStorage",
+      "window.html",
+      "localStore"
+    ],
+    "a": 1,
+    "why": "localStorage."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Do odczytu JSON z tekstu użyjesz:",
+    "opts": [
+      "JSON.parse",
+      "document.css",
+      "JSON.decode",
+      "window.html"
+    ],
+    "a": 0,
+    "why": "JSON.parse."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Po createElement musisz:",
+    "opts": [
+      "odświeżyć przeglądarkę F5",
+      "zapisać do localStorage",
+      "tylko ustawić id",
+      "dodać do drzewa (append)"
+    ],
+    "a": 3,
+    "why": "Bez append nie widać elementu."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Galerię obrazów trzymasz zwykle w:",
+    "opts": [
+      "tablicy ścieżek + indeks",
+      "SQL w przeglądarce",
+      "PHP bez JS",
+      "CSS only"
+    ],
+    "a": 0,
+    "why": "Tablica URL-i."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Indeks galerii po ostatnim elemencie (przy \"następny\"):",
+    "opts": [
+      "wraca do 0 (modulo)",
+      "zostaje poza zakresem",
+      "usuwa tablicę",
+      "NaN"
+    ],
+    "a": 0,
+    "why": "i = (i + 1) % length."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Sumowanie usług z checkbox: pętla po:",
+    "opts": [
+      "wszystkich input[type=checkbox]:checked",
+      "select options",
+      "tylko pierwszym checkbox",
+      "img"
+    ],
+    "a": 0,
+    "why": "Zaznaczone checkboxy."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Pokaz/ukryj zakładki: zwykle zmieniasz:",
+    "opts": [
+      "location.href",
+      "display / classList",
+      "charset",
+      "DOCTYPE"
+    ],
+    "a": 1,
+    "why": "Widoczność bloków."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Komunikat błędu walidacji możesz wstawić:",
+    "opts": [
+      "alert LUB tekst w elemencie strony",
+      "tylko alert",
+      "tylko title karty",
+      "tylko CSS content"
+    ],
+    "a": 0,
+    "why": "Zależnie od arkusza."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "value z <select> to:",
+    "opts": [
+      "value zaznaczonej option",
+      "liczba option",
+      "id select",
+      "tekst widoczny option zawsze różny od value"
+    ],
+    "a": 0,
+    "why": "select.value."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Aby odczytać liczbę z input, bezpieczniej:",
+    "opts": [
+      "Number(x) / parseFloat i sprawdzić NaN",
+      "x + 0 na stringu z literami",
+      "eval(x)",
+      "x.toFixed bez Number"
+    ],
+    "a": 0,
+    "why": "Jawna konwersja + walidacja."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "document.write po załadowaniu strony:",
+    "opts": [
+      "wymagany przez CKE",
+      "to jedyny sposób DOM",
+      "dopina na koniec body bezpiecznie",
+      "może nadpisać dokument — unikaj na egzaminie przy DOM"
+    ],
+    "a": 3,
+    "why": "Lepiej textContent/append."
+  },
+  {
+    "topic": "JavaScript",
+    "q": "Funkcja bez return zwraca:",
+    "opts": [
+      "undefined",
+      "null zawsze",
+      "false",
+      "0"
+    ],
+    "a": 0,
+    "why": "Domyślnie undefined."
+  }
+]

@@ -1,0 +1,26 @@
+INF.03 AI-trener — bot konsolowy + lokalna Ollama
+=================================================
+
+Przedmiot: INF.03 (HTML, CSS, JavaScript + trochę SQL/PHP z teorii).
+
+Sztuczka projektu: AI działa LOKALNIE przez Ollama (bez chmurowego GPT).
+
+Co potrafi:
+  1) Test — 30 losowych pytań z banku (~250+)
+  2) Temat — test tylko z HTML / CSS / JS
+  3) Czat AI — np. „jak zrobić galerię”, „różnica padding vs margin”
+  4) Po złej odpowiedzi można poprosić AI o wyjaśnienie
+
+Ollama (raz):
+  — aplikacja: /Applications/Ollama.app
+  — w terminalu: ollama pull qwen2.5:3b
+
+Uruchomienie:
+  cd ~/PythonProjects/INF03-AI-trener
+  python3 -m pip install -r requirements.txt
+  python3 bot.py
+
+Opcjonalnie: cp .env.example .env  (inna model)
+
+Test działa nawet gdy Ollama jest wyłączona.
+Czat i wyjaśnienia — potrzebna uruchomiona Ollama + pobrany model.

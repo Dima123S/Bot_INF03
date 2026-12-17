@@ -24,3 +24,5 @@ Opcjonalnie: cp .env.example .env  (inna model)
 
 Test działa nawet gdy Ollama jest wyłączona.
 Czat i wyjaśnienia — potrzebna uruchomiona Ollama + pobrany model.
+
+Dokumentacja (PDF): Dokumentacja_INF03_AI_trener.pdf

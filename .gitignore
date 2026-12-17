@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+docs/shots/raw_*.txt
+docs/shots/*.pdf.png
+docs/fonts/
